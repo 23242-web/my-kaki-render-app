@@ -1,6 +1,7 @@
 Flask
 ultralytics
-opencv-python
+opencv-python-headless
 numpy
-requests
 gunicorn
+# ↓ この1行を追加し、CPU版に限定する
+torch==2.0.1+cpu
